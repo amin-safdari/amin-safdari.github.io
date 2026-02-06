@@ -9,41 +9,49 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: #f5f7fa;
+            background-color: #f0f8ff; /* Light blue for water/environment theme */
             color: #2d3748;
             line-height: 1.6;
         }
         .container {
-            max-width: 1000px;
+            max-width: 1200px;
             margin: 0 auto;
             padding: 40px 20px;
         }
         header {
             text-align: center;
-            padding: 60px 20px;
-            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #007bff, #20c997); /* Blue to green gradient for water/wastewater theme */
             color: white;
             border-radius: 0 0 20px 20px;
         }
+        .profile-pic {
+            border-radius: 50%;
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 20px;
+        }
         h1 {
             margin: 0;
-            font-size: 2.8em;
+            font-size: 3em;
         }
         .tagline {
-            font-size: 1.3em;
+            font-size: 1.4em;
             margin: 10px 0 20px;
             opacity: 0.9;
         }
         section {
             margin: 60px 0;
-            padding: 30px;
+            padding: 40px;
             background: white;
             border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
         }
         h2 {
-            color: #4a5568;
-            border-bottom: 3px solid #667eea;
+            color: #007bff; /* Blue theme */
+            border-bottom: 3px solid #20c997; /* Green accent */
             padding-bottom: 10px;
             margin-bottom: 25px;
         }
@@ -55,30 +63,71 @@
             margin: 12px 0;
             font-size: 1.1em;
         }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skill-item {
+            background: #e8f4f8; /* Light blue */
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 123, 255, 0.1);
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .project-item {
+            background: #e8f4f8;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .project-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+        }
+        .resume-download {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+        .resume-download:hover {
+            background: #0056b3;
+        }
         a {
-            color: #667eea;
+            color: #007bff;
             text-decoration: none;
             font-weight: 600;
         }
         a:hover {
             text-decoration: underline;
         }
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 15px;
-        }
-        .skill-item {
-            background: #edf2f7;
-            padding: 15px;
-            border-radius: 8px;
-            text-align: center;
+        @media (max-width: 768px) {
+            header {
+                padding: 60px 20px;
+            }
+            section {
+                padding: 30px 15px;
+            }
         }
     </style>
 </head>
 <body>
 
     <header>
+        <img src="https://jonbradley.co.uk/wp-content/uploads/2025/03/BLOG.1-MAIN-IMAGE.jpg" alt="Professional Photo of Amin Safdari" class="profile-pic">
         <h1>Amin Safdari</h1>
         <p class="tagline">Environmental Engineer | Sustainability Project Manager | CEO at Toose'e Paydar Fanavari Ayandeh</p>
     </header>
@@ -88,11 +137,11 @@
         <section>
             <h2>About Me</h2>
             <p>With over 10 years of experience in civil and environmental engineering, I specialize in environmental impact assessments, wastewater treatment design, landfill planning, and sustainable infrastructure projects. Currently leading an environmental technology firm focused on innovative wastewater and waste management solutions.</p>
-            <p>MSc in Environmental Engineering (thesis in progress) | Multiple Q1/Q2 publications | Experienced in advanced modeling tools.</p>
+            <p>MSc in Environmental Engineering (thesis in progress) | Multiple Q1/Q2 publications | Experienced in advanced modeling tools for air, water, and waste systems.</p>
         </section>
 
         <section>
-            <h2>Key Expertise & Tools</h2>
+            <h2>Skills & Certifications</h2>
             <div class="skills-grid">
                 <div class="skill-item">Environmental Impact Assessment (EIA)</div>
                 <div class="skill-item">Wastewater Treatment Design</div>
@@ -104,26 +153,43 @@
                 <div class="skill-item">GIS & Spatial Analysis (ArcGIS, QGIS)</div>
                 <div class="skill-item">Project Scheduling (Primavera P6, MS Project)</div>
                 <div class="skill-item">Scientific Writing (LaTeX)</div>
+                <div class="skill-item">HSE Management Systems (ISO 14001, 45001)</div>
+                <div class="skill-item">Python Programming for Data Analysis</div>
             </div>
         </section>
 
         <section>
             <h2>Selected Projects</h2>
-            <ul>
-                <li><strong>Sanitary Landfill Design & EIA</strong> – Bushehr, Saveh, Neyshabur, Bandar-e Deylam (Site selection, permitting, gas emission modeling with LandGEM)</li>
-                <li><strong>Industrial Wastewater Treatment Optimization</strong> – Qaenat Steel Complex & Qaen Industrial Town (Process upgrade using advanced modeling)</li>
-                <li><strong>Wetland-Based Wastewater Treatment</strong> – Ferdows roadside stations (Nature-based solution design)</li>
-                <li><strong>Heavy Livestock Wastewater Treatment</strong> – Tabas Dairy Farm (RBC system design)</li>
-            </ul>
-            <p><a href="#">View full portfolio →</a> (to be added soon)</p>
+            <div class="projects-grid">
+                <div class="project-item">
+                    <img src="https://media.licdn.com/dms/image/v2/D4D12AQH9H_Pv1X6Fzg/article-inline_image-shrink_1000_1488/article-inline_image-shrink_1000_1488/0/1694605062694?e=2147483647&v=beta&t=nm5KjyJp4nUTZY26W7B0Vpe-OtluwyWScGWBg-XCksk" alt="GIS Map for Environmental Impact Assessment" class="project-img">
+                    <h3>Environmental Impact Assessment (EIA) - Urban Wastewater Transfer Canal</h3>
+                    <p>Conducted GIS-based site analysis and impact modeling for Pakdasht urban wastewater project, Tehran Province.</p>
+                </div>
+                <div class="project-item">
+                    <img src="https://www.weblakes.com/wp-content/uploads/2024/03/mt5_mar24.png" alt="AERMOD Air Dispersion Modeling Output" class="project-img">
+                    <h3>Air Quality Modeling for Industrial Sites</h3>
+                    <p>Utilized AERMOD to simulate pollutant dispersion in various EIA projects, ensuring regulatory compliance.</p>
+                </div>
+                <div class="project-item">
+                    <img src="https://www.netsolwater.com/netsol-water/assets/img/product-images/Understanding_of_a_sewage_treatment_plant_via_diagram.jpg" alt="Wastewater Treatment Plant Diagram" class="project-img">
+                    <h3>Wastewater Treatment Design - Qaenat Steel Complex</h3>
+                    <p>Optimized process design for industrial wastewater treatment plant, incorporating advanced schematic planning.</p>
+                </div>
+            </div>
         </section>
 
         <section style="text-align: center; margin-top: 60px;">
-            <h2>Connect & Contact</h2>
+            <h2>Download Resume</h2>
+            <a href="https://amin-safdari.github.io/resume.pdf" class="resume-download" target="_blank">Download Resume (PDF)</a>
+            <p style="margin-top: 20px;">Note: Upload your actual resume PDF to the repository and replace the link above.</p>
+        </section>
+
+        <section style="text-align: center;">
+            <h2>Connect with Me</h2>
             <p>
                 <a href="https://linkedin.com/in/amin-safdari">LinkedIn</a> • 
-                <a href="mailto:your.email@example.com">Email</a> • 
-                <a href="[LINK TO RESUME PDF]">Download Resume (PDF)</a>
+                <a href="mailto:your.email@example.com">Email</a>
             </p>
         </section>
 
